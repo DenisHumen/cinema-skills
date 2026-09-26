@@ -1,0 +1,36 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets — never commit API keys (TTS, video models, etc.)
+.env
+.env.*
+!.env.example
+
+# Local test projects and renders
+/tmp/
+/out/
+/test-projects/
+*.log
+
+# Heavy media: skills should not ship footage or renders
+*.mp4
+*.mov
+*.mxf
+*.braw
+*.r3d
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3

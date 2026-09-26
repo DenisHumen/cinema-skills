@@ -1,0 +1,17 @@
+{
+  "name": "cinema-skills",
+  "owner": {
+    "name": "DenisHumen"
+  },
+  "metadata": {
+    "description": "A growing library of Claude skills for cinematic AI-assisted video production — from script to a graded, voiced mini-series in one consistent style."
+  },
+  "plugins": [
+    {
+      "name": "cinema",
+      "source": "./",
+      "description": "All cinema skills in one plugin: pipeline, screenwriting, directing, cinematography, editing, color grading, sound & voice, AI generation, titles & VFX, series production.",
+      "category": "creative"
+    }
+  ]
+}

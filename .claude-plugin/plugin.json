@@ -1,0 +1,35 @@
+{
+  "name": "cinema",
+  "description": "Claude skills for cinematic AI-assisted video production: screenplay, directing, cinematography, editing, color grading, sound & voice-over, AI generation with a consistent style, titles/VFX and mini-series production.",
+  "author": {
+    "name": "DenisHumen",
+    "url": "https://github.com/DenisHumen"
+  },
+  "homepage": "https://github.com/DenisHumen/cinema-skills",
+  "repository": "https://github.com/DenisHumen/cinema-skills",
+  "license": "MIT",
+  "keywords": [
+    "filmmaking",
+    "cinematography",
+    "screenwriting",
+    "directing",
+    "video-editing",
+    "color-grading",
+    "voice-over",
+    "ai-video",
+    "ffmpeg",
+    "mini-series"
+  ],
+  "skills": [
+    "./skills/00-pipeline/",
+    "./skills/screenwriting/",
+    "./skills/directing/",
+    "./skills/cinematography/",
+    "./skills/editing/",
+    "./skills/color-grading/",
+    "./skills/sound-and-voice/",
+    "./skills/ai-generation/",
+    "./skills/titles-and-vfx/",
+    "./skills/series-production/"
+  ]
+}

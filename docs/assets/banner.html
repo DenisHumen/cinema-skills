@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<!--
+  Banner source for README images. Render with headless Edge/Chrome:
+    msedge --headless=new --hide-scrollbars --virtual-time-budget=8000 --window-size=1600,640 --screenshot=banner.png     "file:///…/banner.html#en"
+    msedge --headless=new --hide-scrollbars --virtual-time-budget=8000 --window-size=1600,640 --screenshot=banner-ru.png  "file:///…/banner.html#ru"
+    msedge --headless=new --hide-scrollbars --virtual-time-budget=8000 --window-size=1280,640 --screenshot=social-preview.png "file:///…/banner.html#social"
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=block" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: var(--w); height: var(--h); overflow: hidden; background: #07080b; font-family: Poppins, Montserrat, sans-serif; color: #f6f1ea; position: relative; }
+  .glow { position: absolute; border-radius: 50%; filter: blur(115px); }
+  .g1 { width: 780px; height: 560px; left: -170px; top: -270px; background: rgba(255, 122, 36, .52); }
+  .g2 { width: 820px; height: 620px; right: -170px; top: -250px; background: rgba(20, 184, 166, .42); }
+  .g3 { width: 620px; height: 420px; left: 38%; bottom: -340px; background: rgba(255, 176, 72, .20); }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 48px 48px; mask-image: radial-gradient(ellipse at 30% 40%, #000 20%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at 30% 40%, #000 20%, transparent 75%); }
+  .perf { position: absolute; left: 0; right: 0; height: 18px; display: flex; gap: 14px; padding-left: 10px; opacity: .10; }
+  .perf i { width: 14px; height: 10px; margin-top: 4px; border-radius: 3px; background: #fff; flex: none; }
+  .perf.top { top: 0; } .perf.bot { bottom: 0; }
+
+  .left { position: absolute; left: var(--pad); top: 50%; transform: translateY(-50%); width: var(--lw); z-index: 3; }
+  .brand { display: flex; align-items: center; gap: 22px; }
+  .brand h1 { margin: 0; font-size: var(--title); font-weight: 700; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+  .tag { margin-top: 26px; font-size: var(--tag); font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
+  .tag b { background: linear-gradient(100deg, #ffc27a, #ff8a3d 40%, #2dd4bf 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { margin-top: 16px; font-size: var(--sub); color: #bdb4a8; line-height: 1.5; }
+  .pills { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill { padding: 8px 16px; border-radius: 999px; font-size: var(--pill); font-weight: 500; color: #f3eee7; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); }
+  .pill.hot { background: linear-gradient(120deg, #ff7a24, #e8524a 50%, #14a79a); border-color: transparent; box-shadow: 0 10px 30px -8px rgba(255,122,36,.65); }
+
+  .win { position: absolute; border-radius: 20px; overflow: hidden; background: #0c0f13; box-shadow: 0 40px 120px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.12); transform: perspective(1600px) rotateY(-16deg) rotateX(5deg) rotateZ(1deg); }
+  .bar { height: 38px; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: rgba(255,255,255,.04); border-bottom: 1px solid rgba(255,255,255,.07); font: 500 13px 'JetBrains Mono', monospace; color: #9aa4ad; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .bar span.t { margin-left: 10px; }
+
+  .monitor { right: var(--mr); top: var(--mt); width: var(--mw); box-shadow: 0 40px 120px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.12), 0 0 100px -10px rgba(255,122,36,.40); }
+  .frame { position: relative; margin: 16px 16px 0; border-radius: 8px; overflow: hidden; background: #000; }
+  .frame svg { display: block; width: 100%; }
+  .hud { position: absolute; font: 600 12px 'JetBrains Mono', monospace; color: rgba(255,255,255,.75); letter-spacing: .04em; }
+  .hud.tl { left: 14px; top: 10px; } .hud.tr { right: 14px; top: 10px; } .hud.bl { left: 14px; bottom: 10px; color: rgba(255,210,150,.85); } .hud.br { right: 14px; bottom: 10px; }
+  .rec { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ff4d4d; margin-right: 6px; box-shadow: 0 0 10px #ff4d4d; }
+  .panel { display: flex; align-items: center; gap: 26px; padding: 16px 22px 18px; }
+  .wheel { text-align: center; font: 500 11px 'JetBrains Mono', monospace; color: #8f99a3; }
+  .wheel .w { position: relative; width: 78px; height: 78px; border-radius: 50%; margin-bottom: 6px; background: radial-gradient(circle, rgba(18,20,24,1) 0 18%, rgba(18,20,24,.55) 55%, rgba(18,20,24,0) 72%), conic-gradient(from 0deg, #ff5a5a, #ffc44d, #7cff6b, #3fe0e0, #4d7dff, #d45cff, #ff5a5a); box-shadow: inset 0 0 0 2px rgba(255,255,255,.12); }
+  .wheel .w::after { content: ''; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px rgba(0,0,0,.6), 0 0 12px rgba(255,255,255,.8); left: calc(50% - 5px + var(--px)); top: calc(50% - 5px + var(--py)); }
+  .scope { flex: 1; height: 86px; border-radius: 8px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.06); overflow: hidden; }
+  .scope svg { display: block; width: 100%; height: 100%; }
+
+  .term { right: var(--tr); top: var(--tt); width: var(--tw); box-shadow: 0 30px 90px -20px rgba(0,0,0,.95), 0 0 0 1px rgba(255,255,255,.14), 0 0 70px -20px rgba(20,184,166,.5); }
+  .code { padding: 16px 20px 18px; font: 400 var(--mono) 'JetBrains Mono', monospace; line-height: 1.75; color: #d7dde2; white-space: pre; }
+  .code .p { color: #ff9a57; } .code .ok { color: #2dd4bf; } .code .run { color: #ffc27a; } .code .dim { color: #6b7580; }
+</style>
+</head>
+<body>
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <div class="grid"></div>
+  <div class="perf top" id="perfTop"></div><div class="perf bot" id="perfBot"></div>
+
+  <!-- grading monitor -->
+  <div class="win monitor">
+    <div class="bar"><i class="dot" style="background:#ff5f57"></i><i class="dot" style="background:#febc2e"></i><i class="dot" style="background:#28c840"></i><span class="t">EP01_SC03_SH07 · look: night_teal.cube</span></div>
+    <div class="frame">
+      <svg viewBox="0 0 1200 502" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#041a21"/><stop offset=".38" stop-color="#0d4650"/><stop offset=".62" stop-color="#b4553a"/><stop offset=".74" stop-color="#ff9a4d"/><stop offset=".8" stop-color="#ffc27a"/>
+          </linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1d0"/><stop offset=".35" stop-color="#ffd08a"/><stop offset="1" stop-color="#ff9a4d" stop-opacity="0"/></radialGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9874a"/><stop offset=".25" stop-color="#6b3a2f"/><stop offset="1" stop-color="#051418"/></linearGradient>
+          <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
+          <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .10"/></feComponentTransfer></filter>
+        </defs>
+        <rect width="1200" height="502" fill="url(#sky)"/>
+        <circle cx="815" cy="318" r="150" fill="url(#sun)" opacity=".9"/>
+        <circle cx="815" cy="318" r="44" fill="#fff0cf"/>
+        <path d="M0 330 L90 290 L170 312 L260 262 L350 300 L430 276 L520 318 L600 296 L700 330 L1200 330 L1200 360 L0 360Z" fill="#0f3a41" opacity=".85"/>
+        <path d="M0 345 L120 318 L230 340 L330 300 L440 338 L560 322 L640 346 L760 330 L880 352 L1000 318 L1100 338 L1200 322 L1200 372 L0 372Z" fill="#0a262c"/>
+        <rect y="366" width="1200" height="136" fill="url(#water)"/>
+        <rect x="780" y="370" width="70" height="4" fill="#ffe1ad" opacity=".8"/><rect x="760" y="384" width="110" height="3" fill="#ffd08a" opacity=".55"/><rect x="740" y="398" width="150" height="3" fill="#ffc27a" opacity=".35"/><rect x="720" y="414" width="190" height="2" fill="#ffb45e" opacity=".22"/>
+        <path d="M0 430 C200 420 330 440 520 432 C700 424 900 446 1200 428 L1200 502 L0 502Z" fill="#03090b"/>
+        <g fill="#020607">
+          <ellipse cx="602" cy="332" rx="11" ry="12"/>
+          <path d="M586 346 Q602 338 618 346 L624 404 L616 406 L612 432 L604 432 L602 408 L598 432 L590 432 L588 406 L580 404Z"/>
+        </g>
+        <rect width="1200" height="502" fill="url(#vig)"/>
+        <rect width="1200" height="502" filter="url(#grain)"/>
+      </svg>
+      <div class="hud tl"><span class="rec"></span>A001 · 24 fps</div>
+      <div class="hud tr">2.39 : 1</div>
+      <div class="hud bl">01:03:12:08</div>
+      <div class="hud br">35mm · f/2 · 3200K</div>
+    </div>
+    <div class="panel">
+      <div class="wheel"><div class="w" style="--px:-12px; --py:6px"></div>LIFT</div>
+      <div class="wheel"><div class="w" style="--px:-4px; --py:2px"></div>GAMMA</div>
+      <div class="wheel"><div class="w" style="--px:10px; --py:-9px"></div>GAIN</div>
+      <div class="scope"><svg id="scope" viewBox="0 0 400 86" preserveAspectRatio="none"></svg></div>
+    </div>
+  </div>
+
+  <!-- terminal -->
+  <div class="win term">
+    <div class="bar"><i class="dot" style="background:#ff5f57"></i><i class="dot" style="background:#febc2e"></i><i class="dot" style="background:#28c840"></i><span class="t">~/.claude/skills/cinema</span></div>
+    <div class="code" id="code"></div>
+  </div>
+
+  <div class="left">
+    <div class="brand">
+      <svg id="logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="lg" x1="6" y1="4" x2="60" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB060"/><stop offset=".5" stop-color="#F0603F"/><stop offset="1" stop-color="#12A89B"/></linearGradient>
+          <radialGradient id="lh" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18 12) rotate(50) scale(40)"><stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lg)"/><rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lh)"/>
+        <g transform="rotate(-12 14 24)">
+          <rect x="12" y="15" width="40" height="9" rx="2.5" fill="#fff"/>
+          <path d="M18 15 L23 15 L19 24 L14 24Z M28 15 L33 15 L29 24 L24 24Z M38 15 L43 15 L39 24 L34 24Z M48 15 L52 15 L52 17 L49 24 L44 24Z" fill="#3a1d16" opacity=".75"/>
+        </g>
+        <rect x="12" y="27" width="40" height="23" rx="3.5" fill="#fff"/>
+        <path d="M28 33 L38 38.5 L28 44Z" fill="#E0573F"/>
+      </svg>
+      <h1>Cinema Skills</h1>
+    </div>
+    <div class="tag" id="tag">Claude skills for <b>cinematic AI video</b></div>
+    <div class="sub" id="sub">Script → directed shots → color grade → voice‑over → mini‑series. One consistent style, one skill per craft.</div>
+    <div class="pills" id="pills">
+      <span class="pill hot">Claude Agent Skills</span><span class="pill">Screenwriting</span><span class="pill">Directing</span><span class="pill">Color grading</span><span class="pill">Voice‑over</span><span class="pill">Mini‑series</span><span class="pill">EN / RU</span>
+    </div>
+  </div>
+
+<script>
+  // #en (1600x640, default) | #ru (1600x640) | #social (1280x640)
+  const social = location.hash.includes('social')
+  const ru = location.hash.includes('ru')
+  const v = social
+    ? { w: 1280, h: 640, pad: 64, lw: 620, title: '70px', tag: '30px', sub: '18px', pill: '14px', logo: 70, mr: '-250px', mt: '86px', mw: '760px', tr: '-30px', tt: '420px', tw: '420px', mono: '13px' }
+    : { w: 1600, h: 640, pad: 90, lw: 700, title: '82px', tag: '34px', sub: '19px', pill: '15px', logo: 82, mr: '-120px', mt: '62px', mw: '860px', tr: '36px', tt: '424px', tw: '460px', mono: '14px' }
+  const r = document.documentElement.style
+  for (const [k, val] of Object.entries(v)) r.setProperty('--' + k, typeof val === 'number' ? val + 'px' : val)
+  const logo = document.getElementById('logo'); logo.setAttribute('width', v.logo); logo.setAttribute('height', v.logo)
+
+  // film perforations along the edges
+  for (const id of ['perfTop', 'perfBot']) document.getElementById(id).innerHTML = '<i></i>'.repeat(Math.ceil(v.w / 28))
+
+  // fake waveform scope (deterministic)
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647
+  let svg = ''
+  for (let x = 2; x < 400; x += 2.2) {
+    const t = x / 400
+    const mid = 58 - 26 * Math.sin(t * Math.PI * 1.1) - (t > .62 && t < .76 ? 22 : 0)
+    for (let k = 0; k < 7; k++) {
+      const y = mid + (rnd() - .5) * 30
+      const c = t > .58 ? 'rgba(255,170,90,' : 'rgba(45,212,191,'
+      svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="1.4" height="1.4" fill="${c}${(.35 + rnd() * .5).toFixed(2)})"/>`
+    }
+  }
+  for (const y of [14, 43, 72]) svg = `<line x1="0" x2="400" y1="${y}" y2="${y}" stroke="rgba(255,255,255,.07)" stroke-width="1"/>` + svg
+  document.getElementById('scope').innerHTML = svg
+
+  const code = ru
+    ? `<span class="p">$</span> /cinema:pipeline-orchestrator
+<span class="ok">✓</span> бриф         <span class="ok">✓</span> сценарий
+<span class="ok">✓</span> стиль-библия <span class="ok">✓</span> список кадров
+<span class="run">▸</span> исходники → монтаж → грейдинг
+<span class="dim">○ звук и озвучка   ○ экспорт</span>`
+    : `<span class="p">$</span> /cinema:pipeline-orchestrator
+<span class="ok">✓</span> brief        <span class="ok">✓</span> script
+<span class="ok">✓</span> style bible  <span class="ok">✓</span> shot list
+<span class="run">▸</span> sources → edit → grade
+<span class="dim">○ sound &amp; voice   ○ export</span>`
+  document.getElementById('code').innerHTML = code
+
+  if (ru) {
+    document.getElementById('tag').innerHTML = 'Навыки Claude для <b>кино на ИИ</b>'
+    document.getElementById('sub').innerHTML = 'Сценарий → режиссура сцен → цветокоррекция → озвучка → мини‑сериал. Единый стиль, отдельный навык на каждое ремесло.'
+    document.getElementById('pills').innerHTML = '<span class="pill hot">Claude Agent Skills</span><span class="pill">Сценарий</span><span class="pill">Режиссура</span><span class="pill">Цветокоррекция</span><span class="pill">Озвучка</span><span class="pill">Мини‑сериалы</span><span class="pill">RU / EN</span>'
+  }
+</script>
+</body>
+</html>
