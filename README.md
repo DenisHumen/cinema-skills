@@ -101,6 +101,8 @@ cinema-skills/
 
 ## 🚀 Install
 
+To test the shipped screenwriting, directing, and cinematography skills without installing Claude Code locally, [run Cinema Skills in your browser](https://socialistic.ai/en/skill/cinema-skills-72460c?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink) (start from a story idea or paste a Fountain scene).
+
 ### Option 1 — plugin marketplace (recommended)
 
 Inside Claude Code:
