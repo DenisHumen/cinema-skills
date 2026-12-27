@@ -95,7 +95,7 @@ cinema-skills/
 | 04 | [`editing`](skills/editing/) | assembly, rhythm, ffmpeg recipes, subtitles, OTIO/EDL/FCPXML | `edit-` |
 | 05 | [`color-grading`](skills/color-grading/) | color management, correction, LUTs, shot matching, film emulation, QC | `grade-` |
 | 06 | [`sound-and-voice`](skills/sound-and-voice/) | voice design, TTS voice-over, dubbing, sound design, music, mix | `voice-` / `sound-` |
-| 07 | [`ai-generation`](skills/ai-generation/) | style lock, consistent characters, keyframes, image-to-video, drift checks | `gen-` |
+| 07 | [`ai-generation`](skills/ai-generation/) | video remake and clone, style lock, consistent characters, keyframes, image-to-video, drift checks | `gen-` |
 | 08 | [`titles-and-vfx`](skills/titles-and-vfx/) | titles, lower thirds, credits, compositing, cleanup, transitions | `titles-` / `vfx-` |
 | 09 | [`series-production`](skills/series-production/) | series bible, season arcs, episodes, continuity, tracking | `series-` |
 

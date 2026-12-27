@@ -95,7 +95,7 @@ cinema-skills/
 | 04 | [`editing`](skills/editing/) | сборка, ритм, рецепты ffmpeg, субтитры, OTIO/EDL/FCPXML | `edit-` |
 | 05 | [`color-grading`](skills/color-grading/) | управление цветом, коррекция, LUT, согласование кадров, эмуляция плёнки, контроль | `grade-` |
 | 06 | [`sound-and-voice`](skills/sound-and-voice/) | подбор голоса, TTS-озвучка, дубляж, саунд-дизайн, музыка, сведение | `voice-` / `sound-` |
-| 07 | [`ai-generation`](skills/ai-generation/) | фиксация стиля, постоянные персонажи, ключевые кадры, image-to-video, контроль «дрейфа» | `gen-` |
+| 07 | [`ai-generation`](skills/ai-generation/) | копия и ремейк видео, фиксация стиля, постоянные персонажи, ключевые кадры, image-to-video, контроль «дрейфа» | `gen-` |
 | 08 | [`titles-and-vfx`](skills/titles-and-vfx/) | титры, плашки, финальные титры, композитинг, чистка, переходы | `titles-` / `vfx-` |
 | 09 | [`series-production`](skills/series-production/) | библия сериала, арки сезона, серии, континуити, трекинг производства | `series-` |
 

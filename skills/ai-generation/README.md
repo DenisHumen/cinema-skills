@@ -5,6 +5,7 @@ every shot — driven by the style bible and the shot list, not by adjectives.
 
 ## Planned skills
 
+- [x] `gen-video-remake` — copies or remakes an existing video: reference breakdown, clone by editing a fragment, remake with your own person and product, 21-chapter staging rule book (in Russian) with a rule picker, clip checks
 - [ ] `gen-style-lock` — turns the style bible into short reusable prompt blocks (look, palette, lens, lighting, texture, negatives) per model
 - [ ] `gen-character-sheet` — consistent characters: reference sheets (front/profile/¾, expressions, wardrobe), fixed descriptors, reference-image / LoRA strategies
 - [ ] `gen-keyframes` — shot list → keyframe prompts for text-to-image, seed and reference policy, variant selection
