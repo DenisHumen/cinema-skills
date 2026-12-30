@@ -101,6 +101,8 @@ cinema-skills/
 
 ## 🚀 Установка
 
+Чтобы протестировать готовые навыки по сценарию, режиссуре и операторской работе без локальной установки Claude Code, можно [запустить Cinema Skills в браузере](https://socialistic.ai/ru/skill/cinema-skills-72460c?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink) — достаточно описать идею или вставить сцену в формате Fountain.
+
 ### Вариант 1 — маркетплейс плагинов (рекомендуется)
 
 Внутри Claude Code:
